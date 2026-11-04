@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import { outreach, games } from '../data/collabs';
+import { outreach, outreachTalks, games } from '../data/outreach';
 import { monthLabel } from '../data/talks';
 ---
-<Base title="Outreach" description="Popular-science writing and games by Albertas Dvirnas for a general audience.">
-  <PageHead kicker="Outreach" title="Popular science" dek="Making research accessible — writing, games and other outreach for a broader audience." />
+<Base title="Outreach" description="Popular-science writing, talks and games by Albertas Dvirnas for a general audience.">
+  <PageHead kicker="Outreach" title="Popular science" dek="Making research accessible — writing, talks, games and other outreach for a broader audience." />
 
   <section class="sec" id="games">
     <div class="sec-head"><h2>Games</h2></div>
@@ -18,6 +18,23 @@ import { monthLabel } from '../data/talks';
             <p class="entry__sub">{g.desc}</p>
             <div>{g.tags.map((t) => <span class="tag">{t}</span>)}</div>
             <div class="entry__links"><a href={g.href}>Play in the browser →</a></div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="sec" id="talks">
+    <div class="sec-head"><h2>Talks</h2></div>
+    <ol class="entry-list">
+      {outreachTalks.map((t) => (
+        <li class="entry">
+          <div class="entry__key">Talk · {monthLabel(t.date)}</div>
+          <div class="entry__body">
+            <h3 class="entry__title"><a href={t.slides}>{t.title}</a></h3>
+            <p class="entry__sub">{t.desc}</p>
+            <div>{t.tags.map((tag) => <span class="tag">{tag}</span>)}</div>
+            <div class="entry__links"><a href={t.slides}>Slides (PDF, 0.6 MB) →</a></div>
           </div>
         </li>
       ))}

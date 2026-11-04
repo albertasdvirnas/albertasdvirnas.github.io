@@ -16,7 +16,7 @@ npm run build    # static site in dist/
 
 | What | File |
 | --- | --- |
-| Publications, talks, projects, collaborations, outreach | `src/data/*.ts` |
+| Publications, talks, projects, network, outreach | `src/data/*.ts` |
 | Name, nav, contact links | `src/data/site.ts` |
 | Page templates | `src/pages/*.astro` |
 | Research reviews | `src/content/reviews/*.mdx` |

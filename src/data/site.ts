@@ -13,7 +13,7 @@ export const nav = [
   { href: '/projects.html', label: 'Projects' },
   { href: '/talks.html', label: 'Talks' },
   { href: '/popular-science.html', label: 'Outreach' },
-  { href: '/collabs.html', label: 'Collabs' },
+  { href: '/network.html', label: 'Network' },
   { href: '/lab.html', label: 'Lab' },
 ];
 

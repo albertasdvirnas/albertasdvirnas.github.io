@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getReviews } from '../lib/reviews';
 
-const pages = ['/', '/reviews.html', '/publications.html', '/projects.html', '/talks.html', '/popular-science.html', '/collabs.html', '/lab.html'];
+const pages = ['/', '/reviews.html', '/publications.html', '/projects.html', '/talks.html', '/popular-science.html', '/network.html', '/lab.html'];
 
 export const GET: APIRoute = async ({ site }) => {
   const today = new Date().toISOString().slice(0, 10);

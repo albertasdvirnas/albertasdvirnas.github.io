@@ -1,10 +1,15 @@
-export const collabs = [
-  { name: 'EF Modeling', href: 'https://github.com/efmodeling', handle: 'github.com/efmodeling', desc: 'Collaborative research group focused on ecological and functional modelling, bringing together applied mathematics and ecological systems.' },
-  { name: 'DNA Dev Code', href: 'https://github.com/dnadevcode', handle: 'github.com/dnadevcode', desc: 'Open-source codebase for optical DNA mapping algorithms, including the DOGMA assembly tool.' },
-];
-
 export const outreach = [
   { kind: 'Blog', title: 'Is it a Dr.?', href: 'https://isitalbertas.wordpress.com/2022/01/26/is-it-a-dr/', date: '2022-01', desc: 'A reflective post written just after my PhD defense, about identity, curiosity, intention, and beginning again.' },
+];
+
+export const outreachTalks = [
+  {
+    title: 'Computational approach to jigsaw puzzles',
+    slides: '/assets/presentations/ef_jigsaw-1_compressed.pdf',
+    date: '2026-03',
+    desc: 'A Friday Sparks talk at IceLab, Umeå University. It starts with the history of jigsaw puzzles and the strategies speed puzzlers use at the Swedish championship, then turns to how computers solve them, and ends on why a puzzle-solving algorithm matters to an ecologist forecasting time series.',
+    tags: ['Jigsaw puzzles', 'Algorithms', 'Time series'],
+  },
 ];
 
 export const games = [
