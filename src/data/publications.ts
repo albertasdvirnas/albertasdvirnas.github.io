@@ -10,12 +10,14 @@ export type Pub = {
   postPhd?: boolean;
 };
 
-export const stats = { articles: 14, citations: 145, inPrep: 3 };
+export const stats = { articles: 16, citations: 145, inPrep: 1 };
 
 export const publications: Pub[] = [
   { year: 'in-prep', status: 'In preparation', title: 'Benchmarking dynamical and neural forecasting for compositional ecological time series', authors: 'Dvirnas A., Stenberg P., Brännström Å.' },
-  { year: 'in-prep', status: 'Submitted', title: 'Rapid analysis of toxin-encoding ETEC plasmids using a basic optical DNA mapping setup suitable for low-resource settings', authors: 'Frykholm K., Wranne M.S., Zachrisson H., Wrande M., Sriram K.K., Dvirnas A., Garcias Puigserver B., Leal-Garza L.M., Sandegren L., Sjöling Å., von Mentzer A., & Westerlund F.' },
-  { year: 'in-prep', status: 'Submitted', title: 'Complete de novo assembly of yeast genomes using enzyme-free, dense optical genome mapping', authors: 'Westerlund F., Leal-Garza L., Zachrisson H., Dvirnas A., Goyal G., Obi I., Sabouri N., Ambjörnsson T.' },
+
+  // Article ASAP (online 5 Nov 2026): add volume, issue and pages to the venue once assigned.
+  { year: 2026, title: 'Rapid analysis of toxin-encoding ETEC plasmids using a basic optical DNA mapping setup with combed DNA', authors: 'Frykholm K., Wranne M.S., Zachrisson H., Wrande M., Sriram K.K., Dvirnas A., Garcias B., Leal-Garza L.M., Sandegren L., Sjöling Å., von Mentzer A., Westerlund F.', venue: 'ACS Infectious Diseases', doi: '10.1021/acsinfecdis.6c00326' },
+  { year: 2026, title: 'Chromosome-scale assembly of yeast genomes using enzyme-free, dense optical genome mapping', authors: 'Leal-Garza L.M., Zachrisson H., Dvirnas A., Goyal G., Obi I., Sriram K.K., Sabouri N., Ambjörnsson T., Westerlund F.', venue: 'Nature Communications, 17:10404', doi: '10.1038/s41467-026-78211-7' },
 
   { year: 2025, top5: true, postPhd: true, title: 'DOGMA: de novo assembly of densely labelled optical DNA maps using a matrix profile approach', authors: 'Dvirnas A., Leal-Garza L.M., Abbaspour Z., Fröbrant E., Frykholm K., Wrande M., Sandegren L., Westerlund F., Ambjörnsson T.', venue: 'PLOS ONE, 20(12): e0335633', doi: '10.1371/journal.pone.0335633', links: [{ label: 'Code', href: 'https://github.com/dnadevcode/dogma' }] },
   { year: 2025, title: 'High-throughput single molecule nanofluidic studies on <em>B. subtilis</em> Rok protein interaction with DNA', authors: 'Pavlova E., Kunnath R.N., van Erp B., Dvirnas A., Sriram K., Dame R., Westerlund F.', venue: 'QRB Discovery, Cambridge Core', doi: '10.1017/qrd.2025.2' },
